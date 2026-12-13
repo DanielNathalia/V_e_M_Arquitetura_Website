@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" type="text/css" href="assets/css/main.css">
+	<link rel="stylesheet" href="assets/css/fontawesome.min.css">
+	<title>Contato - Nome da Empresa</title>
+	<style>
+		/* ESTRUTURA E CARTÕES */
+		.contact-box {
+			background: rgba(255, 255, 255, 0.03) !important;
+			border: 1px solid rgba(255, 255, 255, 0.12) !important;
+			padding: 2.5em !important;
+			border-radius: 16px !important;
+			backdrop-filter: blur(12px);
+			-webkit-backdrop-filter: blur(12px);
+			box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+			transition: transform 0.3s ease, border-color 0.3s ease;
+		}
+
+		.contact-box:hover {
+			border-color: rgba(255, 255, 255, 0.22) !important;
+		}
+
+		.title-divider {
+			border-bottom: 2px solid rgba(255, 255, 255, 0.15) !important;
+			padding-bottom: 0.6em !important;
+			margin-bottom: 1.8em !important;
+			display: flex;
+			align-items: center;
+			gap: 10px;
+			font-size: 1.4rem;
+			font-weight: 600;
+			color: #ffffff;
+		}
+
+		/* FORMULÁRIO DE FEEDBACK */
+		#form-feedback input[type="text"],
+		#form-feedback input[type="email"],
+		#form-feedback textarea {
+			background: rgba(0, 0, 0, 0.25) !important;
+			border: 1px solid rgba(255, 255, 255, 0.15) !important;
+			border-radius: 8px !important;
+			color: #ffffff !important;
+			padding: 0.9em 1.2em !important;
+			font-size: 0.95rem !important;
+			transition: all 0.3s ease !important;
+			width: 100%;
+			box-sizing: border-box;
+		}
+
+		#form-feedback input[type="text"]:focus,
+		#form-feedback input[type="email"]:focus,
+		#form-feedback textarea:focus {
+			border-color: #38bdf8 !important;
+			background: rgba(0, 0, 0, 0.4) !important;
+			box-shadow: 0 0 12px rgba(56, 189, 248, 0.25) !important;
+			outline: none !important;
+		}
+
+		#form-feedback input[type="submit"] {
+			background: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%) !important;
+			color: #ffffff !important;
+			border: none !important;
+			border-radius: 8px !important;
+			padding: 0.9em 2em !important;
+			font-weight: 700 !important;
+			letter-spacing: 1px !important;
+			text-transform: uppercase !important;
+			cursor: pointer !important;
+			transition: all 0.3s ease !important;
+			box-shadow: 0 4px 15px rgba(2, 132, 199, 0.3) !important;
+		}
+
+		#form-feedback input[type="submit"]:hover {
+			transform: translateY(-2px) !important;
+			box-shadow: 0 8px 25px rgba(2, 132, 199, 0.5) !important;
+		}
+
+		/* INFORMAÇÕES DE LOCALIZAÇÃO E HORÁRIO */
+		.info-contato-container {
+			margin-top: 2em;
+			padding-top: 1.5em;
+			border-top: 1px solid rgba(255, 255, 255, 0.1);
+		}
+
+		.info-item {
+			display: flex;
+			align-items: center;
+			gap: 12px;
+			margin-bottom: 0.9em;
+			color: rgba(255, 255, 255, 0.85);
+			font-size: 0.95rem;
+		}
+
+		.info-item i {
+			width: 32px;
+			height: 32px;
+			background: rgba(255, 255, 255, 0.08);
+			border-radius: 50%;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			color: #38bdf8;
+			font-size: 0.9rem;
+		}
+
+		/* ESTILOS FAQ  */
+		.faq-accordion {
+			display: flex;
+			flex-direction: column;
+			gap: 12px;
+			margin-top: 1em;
+			width: 100%;
+		}
+
+		.faq-item {
+			background: rgba(0, 0, 0, 0.25);
+			border: 1px solid rgba(255, 255, 255, 0.1);
+			border-radius: 10px;
+			overflow: hidden;
+			transition: all 0.3s ease;
+			width: 100%;
+		}
+
+		.faq-item.ativo {
+			border-color: rgba(56, 189, 248, 0.4) !important;
+			background: rgba(0, 0, 0, 0.4);
+		}
+
+		.faq-question {
+			width: 100% !important;
+			padding: 1.2em 1.5em;
+			background: transparent;
+			border: none;
+			color: #ffffff;
+			font-size: 0.98rem;
+			font-weight: 600;
+			text-align: left;
+			cursor: pointer;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			gap: 15px;
+			box-sizing: border-box;
+		}
+
+		.faq-question:hover {
+			color: #38bdf8;
+		}
+
+		.faq-icon {
+			font-size: 0.9rem;
+			transition: transform 0.3s ease;
+			color: rgba(255, 255, 255, 0.5);
+		}
+
+		.faq-item.ativo .faq-icon {
+			transform: rotate(180deg);
+			color: #38bdf8;
+		}
+
+		.faq-answer {
+			max-height: 0;
+			overflow: hidden;
+			transition: max-height 0.3s ease, padding 0.3s ease;
+			padding: 0 1.5em;
+			width: 100%;
+			box-sizing: border-box !important;
+			display: block !important;
+		}
+
+		.faq-item.ativo .faq-answer {
+			max-height: 300px !important;
+			padding: 0.5em 1.5em 1.2em 1.5em !important;
+		}
+
+		.faq-answer p {
+			color: rgba(255, 255, 255, 0.8) !important;
+			font-size: 0.93rem !important;
+			line-height: 1.6 !important;
+			margin: 0 !important;
+			width: 100%;
+			display: block !important;
+			white-space: normal !important;
+		}
+	</style>
+</head>
+<body>
+<header>
+	<nav class="mask">
+		<!-- Botão Hambúrguer -->
+		<button type="button" class="menu-hamburguer" id="btn-hamburguer" onclick="toggleMenu(event)" aria-label="Abrir Menu">
+			<i class="fas fa-bars"></i>
+		</button>
+
+		<!-- Lista do Menu -->
+		<ul class="actions special list" id="menu-lista" style="margin-top: 0.2em;">
+			<li><a href="index.html" class="btn-three">Principal</a></li>
+			<li><a href="index.html#portfolio" class="btn-three">Portfólio</a></li>
+			<li><a href="contato.html" class="btn-three">Contato</a></li>
+			<li><a href="login.html" class="btn-three">Login</a></li>
+		</ul>
+	</nav>
+</header>
+
+<section id="about" class="main">
+	<!-- Banner Hero -->
+	<div style="position: relative; width: 100%; height: 60vh; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+		<img src="images/fundoSobreNos.jpg" alt="Vão e Matéria Arquitetura" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1;">
+		<div class="container" style="position: relative; z-index: 3; text-align: center;">
+			<h2 style="font-size: 3.5rem; font-weight: 300; letter-spacing: 2px; margin: 0; text-shadow: 0 2px 10px rgba(0,0,0,0.5);">Entre em contato</h2>
+			<p class="conclusion">Envie sua mensagem pelo formulário abaixo.</p>
+		</div>
+	</div>
+
+	<!-- Conteúdo Principal -->
+	<div class="content dark style2">
+		<div class="container">
+			<div class="row" style="align-items: flex-start !important;">
+
+				<!-- COLUNA DA ESQUERDA -->
+				<div class="col-7 col-12-narrow">
+
+					<!-- Caixa Formulário -->
+					<div class="contact-box" style="margin-bottom: 2em;">
+						<h3 class="title-divider">
+							<i class="far fa-paper-plane" style="color: #38bdf8;"></i> Mande uma mensagem
+						</h3>
+						<form id="form-feedback">
+							<div class="row gtr-uniform">
+								<div id="nome-feedback" class="col-6 col-12-xsmall">
+									<input type="text" name="nome" placeholder="Seu Nome" required />
+								</div>
+								<div id="email-feedback" class="col-6 col-12-xsmall">
+									<input type="email" name="_replyto" placeholder="Seu E-mail" required />
+								</div>
+								<div class="col-12">
+									<textarea id="mensagem-texto" name="mensagem" placeholder="Como podemos ajudar? Deixe sua mensagem ou feedback..." rows="5" required></textarea>
+								</div>
+								<div class="col-12">
+									<ul class="actions" style="margin-bottom: 0;">
+										<li><input type="submit" value="Enviar Mensagem" class="primary" /></li>
+									</ul>
+								</div>
+							</div>
+						</form>
+					</div>
+
+					<!-- Caixa FAQ  -->
+					<div class="contact-box">
+						<h3 class="title-divider">
+							<i class="far fa-question-circle" style="color: #38bdf8;"></i> Perguntas Frequentes
+						</h3>
+
+						<div class="faq-accordion">
+							<!-- Pergunta 1 -->
+							<div class="faq-item">
+								<button type="button" class="faq-question" onclick="toggleFaq(this)">
+									<span>Como funciona o envio de projetos para análise ou orçamento?</span>
+									<i class="fas fa-chevron-down faq-icon"></i>
+								</button>
+								<div class="faq-answer">
+									<p>Você pode enviar seus arquivos (DWG, SKP, PDF ou croquis com medidas) pelo formulário de contato. A empresa avaliará a solicitação e retornará pelo e-mail informado.</p>
+								</div>
+							</div>
+
+							<!-- Pergunta 2 -->
+							<div class="faq-item">
+								<button type="button" class="faq-question" onclick="toggleFaq(this)">
+									<span>Quais regiões são atendidas?</span>
+									<i class="fas fa-chevron-down faq-icon"></i>
+								</button>
+								<div class="faq-answer">
+									<p>As regiões atendidas serão confirmadas pela empresa no retorno à sua solicitação.</p>
+								</div>
+							</div>
+
+							<!-- Pergunta 3 -->
+							<div class="faq-item">
+								<button type="button" class="faq-question" onclick="toggleFaq(this)">
+									<span>Quais formatos de arquivos são aceitos?</span>
+									<i class="fas fa-chevron-down faq-icon"></i>
+								</button>
+								<div class="faq-answer">
+									<p>A compatibilidade de formatos será confirmada conforme o escopo e as ferramentas utilizadas no projeto.</p>
+								</div>
+							</div>
+
+							<!-- Pergunta 4 -->
+							<div class="faq-item">
+								<button type="button" class="faq-question" onclick="toggleFaq(this)">
+									<span>Como funciona a parceria com Arquitetos e Designers (White Label)?</span>
+									<i class="fas fa-chevron-down faq-icon"></i>
+								</button>
+								<div class="faq-answer">
+									<p>A possibilidade de parceria será avaliada conforme as necessidades de cada empresa e projeto.</p>
+								</div>
+							</div>
+
+							<!-- Pergunta 5 -->
+							<div class="faq-item">
+								<button type="button" class="faq-question" onclick="toggleFaq(this)">
+									<span>Qual é o prazo médio de entrega dos detalhamentos?</span>
+									<i class="fas fa-chevron-down faq-icon"></i>
+								</button>
+								<div class="faq-answer">
+									<p>O prazo será informado após a avaliação do escopo e confirmado antes do início do serviço.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+
+				</div>
+
+				<!-- COLUNA DA DIREITA -->
+				<div class="col-5 col-12-narrow">
+					<div class="contact-box">
+						<h3 class="title-divider">
+							<i class="fas fa-headset" style="color: #38bdf8;"></i> Canais Diretos
+						</h3>
+
+						<div class="info-contato-container" aria-label="Canais de contato">
+							<div class="info-item"><i class="fab fa-whatsapp" aria-hidden="true"></i><span>(99)99999-9999</span></div>
+							<div class="info-item"><i class="fas fa-phone-alt" aria-hidden="true"></i><span>(99)9999-9999</span></div>
+							<div class="info-item"><i class="far fa-envelope" aria-hidden="true"></i><span>contato@vaomateriaarq.com.br</span></div>
+						</div>
+
+						<!-- LOCALIZAÇÃO E HORÁRIO -->
+						<div class="info-contato-container">
+							<div class="info-item">
+								<i class="fas fa-map-marker-alt"></i>
+								<span>Matriz-SP</span>
+							</div>
+							<div class="info-item">
+								<i class="far fa-clock"></i>
+								<span>24h</span>
+							</div>
+						</div>
+					</div>
+				</div> <!-- FIM DA COLUNA DIREITA -->
+
+			</div>
+		</div>
+	</div>
+
+</section>
+
+<!-- Scripts -->
+<script>
+	// Menu Hambúrguer Mobile
+	function toggleMenu(event) {
+		if (event) {
+			event.preventDefault();
+			event.stopPropagation();
+		}
+
+		var menu = document.getElementById('menu-lista');
+		if (!menu) return;
+
+		var estiloAtual = window.getComputedStyle(menu).display;
+
+		if (estiloAtual === 'none') {
+			menu.style.setProperty('display', 'flex', 'important');
+		} else {
+			menu.style.setProperty('display', 'none', 'important');
+		}
+	}
+
+	window.addEventListener('resize', function() {
+		var menu = document.getElementById('menu-lista');
+		if (menu && window.innerWidth > 768) {
+			menu.style.removeProperty('display');
+		}
+	});
+
+
+	// FAQ
+	function toggleFaq(button){
+		const item = button.parentElement;
+		const isActive = item.classList.contains('ativo');
+
+		document.querySelectorAll('.faq-item').forEach(el => {
+			el.classList.remove('ativo');
+		});
+
+		if (!isActive) {
+			item.classList.add('ativo');
+		}
+	}
+</script>
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/contato.js"></script>
+</body>
+</html>

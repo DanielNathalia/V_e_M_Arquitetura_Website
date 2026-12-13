@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <title>Mensagens — Nome da Empresa</title>
+    <style>
+        :root { color-scheme: light; --ink:#1f2937; --muted:#6b7280; --line:#e5e7eb; --accent:#047857; }
+        * { box-sizing:border-box; }
+        body { margin:0; color:var(--ink); font:16px/1.5 system-ui,sans-serif; background:#f3f4f6; }
+        header, main { max-width:1100px; margin:auto; padding:1.2rem; }
+        header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; }
+        a { color:var(--accent); }
+        .toolbar { display:flex; gap:.75rem; align-items:center; margin:1rem 0; }
+        .item { padding:1rem; margin:1rem 0; background:white; border:1px solid var(--line); border-radius:10px; }
+        .item h2 { margin:.2rem 0; font-size:1.1rem; }
+        .item p { white-space:pre-wrap; overflow-wrap:anywhere; }
+        .meta { color:var(--muted); font-size:.9rem; }
+        button, select { border:1px solid #9ca3af; border-radius:6px; padding:.5rem .75rem; background:white; color:var(--ink); }
+        button { cursor:pointer; }
+        button.danger { color:#991b1b; }
+        #notice { min-height:1.5rem; }
+    </style>
+</head>
+<body>
+<header>
+    <div><strong>Nome da Empresa</strong><div>Administração de mensagens</div></div>
+    <nav><a href="dashboard.html">Voltar ao painel</a> · <a href="../logout">Encerrar sessão</a></nav>
+</header>
+<main>
+    <h1>Mensagens recebidas</h1>
+    <p id="notice" role="status">Carregando…</p>
+    <section id="messages" aria-live="polite"></section>
+</main>
+<script>
+(() => {
+    const contextPath = window.location.pathname.replace(/\/admin\/.*$/, '');
+    const api = `${contextPath}/api/feedbacks`;
+    const list = document.getElementById('messages');
+    const notice = document.getElementById('notice');
+    async function request(url, options = {}) {
+        const response = await fetch(url, { credentials: 'same-origin', ...options });
+        if (response.status === 401) { window.location.replace(`${contextPath}/login.html`); throw new Error('Sessão encerrada.'); }
+        if (!response.ok) {
+            const data = await response.json().catch(() => ({}));
+            throw new Error(data.message || `Erro ${response.status}`);
+        }
+        return response.status === 204 ? null : response.json();
+    }
+    async function load() {
+        list.replaceChildren(); notice.textContent = 'Carregando…';
+        try {
+            const items = await request(api);
+            if (!Array.isArray(items) || items.length === 0) { notice.textContent = 'Nenhuma mensagem recebida.'; return; }
+            notice.textContent = `${items.length} mensagem(ns).`;
+            items.forEach((item) => {
+                const card = document.createElement('article'); card.className = 'item';
+                const title = document.createElement('h2'); title.textContent = String(item.nome || 'Sem nome');
+                const meta = document.createElement('p'); meta.className = 'meta';
+                const date = item.dataEnvio ? new Date(item.dataEnvio).toLocaleString('pt-BR') : 'Data indisponível';
+                meta.textContent = `${String(item.email || 'E-mail indisponível')} · ${date} · Status: ${String(item.status || 'pendente')}`;
+                const message = document.createElement('p'); message.textContent = String(item.mensagem || '');
+                const status = document.createElement('select'); status.setAttribute('aria-label', 'Status da mensagem');
+                ['pendente', 'aprovado', 'rejeitado'].forEach((value) => { const option = document.createElement('option'); option.value = value; option.textContent = value; status.appendChild(option); });
+                status.value = ['pendente','aprovado','rejeitado'].includes(item.status) ? item.status : 'pendente';
+                const update = document.createElement('button'); update.textContent = 'Atualizar status';
+                update.addEventListener('click', async () => { try { await request(`${api}/${encodeURIComponent(item.id)}/status`, { method:'PUT', headers:{'Content-Type':'application/json'}, body:JSON.stringify({status:status.value}) }); notice.textContent='Status atualizado.'; } catch(e) { notice.textContent=e.message; } });
+                const remove = document.createElement('button'); remove.className='danger'; remove.textContent='Excluir';
+                remove.addEventListener('click', async () => { if (!window.confirm('Excluir esta mensagem?')) return; try { await request(`${api}/${encodeURIComponent(item.id)}`, {method:'DELETE'}); card.remove(); notice.textContent='Mensagem excluída.'; } catch(e) { notice.textContent=e.message; } });
+                const actions = document.createElement('p'); actions.append(status, document.createTextNode(' '), update, document.createTextNode(' '), remove);
+                card.append(title, meta, message, actions); list.appendChild(card);
+            });
+        } catch (error) { notice.textContent = error.message || 'Não foi possível carregar mensagens.'; }
+    }
+    load();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,398 @@
+<head>
+    <title>Vão & Matéria Arquitetura</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/portifolio.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+</head>
+<body class="portfolio-tech-page">
+
+<header>
+    <nav class="mask">
+        <!-- Botão Hambúrguer -->
+        <button type="button" class="menu-hamburguer" id="btn-hamburguer" onclick="toggleMenu(event)" aria-label="Abrir Menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Lista do Menu -->
+        <ul class="actions special list" id="menu-lista" style="margin-top: 0.2em;">
+            <li><a href="index.html" class="btn-three">Principal</a></li>
+            <li><a href="portfolio.html" class="btn-three" aria-current="page">Portfólio</a></li>
+            <li><a href="contato.html" class="btn-three">Contato</a></li>
+            <li><a href="login.html" class="btn-three">Login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="portfolio-page" class="main">
+
+    <!-- Hero Técnico -->
+    <section class="portfolio-hero">
+        <img src="images/fundoSobreNos.jpg" alt="Banner Portfólio Vão & Matéria Arquitetura" class="portfolio-hero__bg">
+        <div class="portfolio-hero__overlay"></div>
+        <div class="container portfolio-hero__content">
+            <span class="tech-tag"><i class="fas fa-microchip"></i> BIM &middot; CONFORTO AMBIENTAL &middot; EXECUÇÃO</span>
+            <h1>Portfólio Técnico de Projetos</h1>
+            <p class="conclusion">
+                Soluções arquitetônicas documentadas com precisão construtiva, desempenho térmico-luminoso e rastreabilidade de materiais.
+            </p>
+        </div>
+    </section>
+
+    <!-- Barra de Filtro e Telemetria do Portfólio -->
+    <section class="tech-toolbar-section">
+        <div class="container tech-toolbar">
+            <div class="tech-filters" role="group" aria-label="Filtrar projetos por categoria">
+                <button type="button" class="tech-filter-btn is-active" data-filter="todos">Todos</button>
+                <button type="button" class="tech-filter-btn" data-filter="residencial">Residencial</button>
+                <button type="button" class="tech-filter-btn" data-filter="reforma">Reforma</button>
+                <button type="button" class="tech-filter-btn" data-filter="comercial">Comercial</button>
+            </div>
+            <div class="tech-status" id="portfolio-contador" aria-live="polite">
+                <span class="tech-status__dot"></span>
+                <span>Índice ativo: carregando base técnica...</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grid de Cards Técnicos -->
+    <section id="portfolio" class="pilares-section portfolio-grid-section">
+        <div class="container">
+            <div id="lista-projetos" class="tech-portfolio-grid" aria-live="polite">
+                <p class="tech-loading">Carregando especificações e projetos…</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faixa Escura de Metodologia Técnica -->
+    <div class="content dark style2 tech-methodology-band">
+        <div class="container">
+            <header style="padding-bottom: 1.5em; text-align: center;">
+                <h3>Padrão de Entrega Técnica</h3>
+            </header>
+            <div class="pilares-grid">
+                <div class="pilar-card tech-spec-card-dark">
+                    <h3>Levantamento &amp; Clima</h3>
+                    <p>
+                        Análise de carta solar, ventos dominantes e condicionantes topográficas antes do estudo preliminar.
+                    </p>
+                </div>
+                <div class="pilar-card tech-spec-card-dark">
+                    <h3>Modelagem &amp; Compatibilização</h3>
+                    <p>
+                        Projeto executivo integrado com estrutura, instalações, luminotécnica e marcenaria para reduzir interferências em obra.
+                    </p>
+                </div>
+                <div class="pilar-card tech-spec-card-dark">
+                    <h3>Controle de Materiais</h3>
+                    <p>
+                        Especificação objetiva de acabamentos, índices de desempenho e memorial descritivo para orçamento transparente.
+                    </p>
+                </div>
+                <div class="pilar-card tech-spec-card-dark">
+                    <h3>Gestão de Obra</h3>
+                    <p>
+                        Acompanhamento técnico periódico, cronograma físico e validação de conformidade até a entrega das chaves.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer id="contato">
+    <ul class="sociais" style="list-style: none; padding: 0; display: inline-flex; gap: 15px; margin: 0;">
+        <!-- Instagram -->
+        <li>
+            <a href="https://www.instagram.com/" target="_blank" title="Instagram">
+                <i class="fab fa-instagram" style="font-size: 2rem; color: #fff;"></i>
+            </a>
+        </li>
+
+        <!-- WhatsApp (Abre pop-up) -->
+        <li>
+            <a href="javascript:void(0)" onclick="abrirModalWhatsapp()" title="WhatsApp">
+                <i class="fab fa-whatsapp" style="font-size: 2rem; color: #fff;"></i>
+            </a>
+        </li>
+
+        <!-- E-mail -->
+        <li>
+            <a href="mailto:contato@vaomateriaarq.com.br" title="Enviar E-mail">
+                <i class="fas fa-envelope" style="font-size: 2rem; color: #fff;"></i>
+            </a>
+        </li>
+    </ul>
+</footer>
+
+<script>
+    function toggleMenu(event) {
+        if (event) {
+            event.preventDefault();
+            event.stopPropagation();
+        }
+
+        var menu = document.getElementById('menu-lista');
+        if (!menu) return;
+
+        var estiloAtual = window.getComputedStyle(menu).display;
+
+        if (estiloAtual === 'none') {
+            menu.style.setProperty('display', 'flex', 'important');
+        } else {
+            menu.style.setProperty('display', 'none', 'important');
+        }
+    }
+
+    window.addEventListener('resize', function() {
+        var menu = document.getElementById('menu-lista');
+        if (menu && window.innerWidth > 768) {
+            menu.style.removeProperty('display');
+        }
+    });
+</script>
+
+<script>
+    window.addEventListener('scroll', function() {
+        const nav = document.querySelector('nav');
+        if (!nav) return;
+        if (window.scrollY > 50) {
+            nav.classList.add('rolado');
+        } else {
+            nav.classList.remove('rolado');
+        }
+    });
+</script>
+
+<script>
+
+    (() => {
+        const container = document.getElementById('lista-projetos');
+        const counterEl = document.getElementById('portfolio-contador');
+        const filterButtons = Array.from(document.querySelectorAll('.tech-filter-btn'));
+        if (!container) return;
+
+        const contextPath = window.location.pathname.replace(/\/[^/]*$/, '');
+        let allProjects = [];
+        let activeFilter = 'todos';
+
+        const fallbackProjects = [
+            {
+                codigo: 'PRJ-014',
+                titulo: 'Residência Pátio Solar',
+                categoria: 'Residencial',
+                slugCategoria: 'residencial',
+                imagemUrl: 'images/fundoSobreNos.jpg',
+                descricao: 'Projeto residencial térreo organizado em torno de pátio central com ventilação cruzada induzida, brises horizontais em madeira tratada e cobertura com isolamento térmico.',
+                specs: {
+                    area: '285 m²',
+                    estrutura: 'Concreto armado + aço',
+                    conforto: 'Ventilação cruzada / Brises',
+                    status: 'Concluído'
+                },
+                tags: ['BIM LOD 300', 'Carta Solar', 'Luminotécnica']
+            },
+            {
+                codigo: 'PRJ-019',
+                titulo: 'Galpão & Estúdio Cerâmico',
+                categoria: 'Comercial',
+                slugCategoria: 'comercial',
+                imagemUrl: 'images/pic01.jpg',
+                descricao: 'Adaptação de galpão para ateliê e showroom com exaustão térmica passiva, piso de alta resistência mecânica e setorização acústica para áreas de produção e atendimento.',
+                specs: {
+                    area: '410 m²',
+                    estrutura: 'Metálica + alvenaria estrutural',
+                    conforto: 'Zenital difusa + exaustão',
+                    status: 'Em execução'
+                },
+                tags: ['Acústica', 'Fluxo Operacional', 'Eficiência']
+            },
+            {
+                codigo: 'PRJ-022',
+                titulo: 'Reforma Apartamento Vão Livre',
+                categoria: 'Reforma',
+                slugCategoria: 'reforma',
+                imagemUrl: 'images/pic02.jpg',
+                descricao: 'Reconfiguração espacial com remoção seletiva de vedações não estruturais, integração de infraestrutura hidráulica e elétrica embutida e marcenaria modulada de precisão.',
+                specs: {
+                    area: '142 m²',
+                    estrutura: 'Laje nervurada existente',
+                    conforto: 'Acústica de piso + LED 2700K',
+                    status: 'Entregue'
+                },
+                tags: ['As-Built', 'Compatibilização', 'Marcenaria']
+            }
+        ];
+
+        function normalizeCategory(rawCategory) {
+            const val = String(rawCategory || '').toLowerCase();
+            if (val.includes('resid')) return 'residencial';
+            if (val.includes('refor')) return 'reforma';
+            if (val.includes('comer')) return 'comercial';
+            return val || 'geral';
+        }
+
+        function resolveSafeImage(url) {
+            if (typeof url !== 'string' || !url.trim()) return null;
+            const clean = url.trim();
+            if (/^uploads\/[A-Za-z0-9-]+\.(?:png|jpe?g|gif|webp)$/i.test(clean)) {
+                return new URL(`${contextPath}/${clean}`, window.location.origin).toString();
+            }
+            if (/^images\/[A-Za-z0-9_-]+\.(?:png|jpe?g|gif|webp)$/i.test(clean)) {
+                return new URL(`${contextPath}/${clean}`, window.location.origin).toString();
+            }
+            return null;
+        }
+
+        function enrichProject(item, index) {
+            const slugCat = item.slugCategoria || normalizeCategory(item.categoria);
+            return {
+                codigo: item.codigo || `PRJ-${String(index + 1).padStart(3, '0')}`,
+                titulo: String(item.titulo || `Projeto Técnico ${index + 1}`),
+                categoria: String(item.categoria || 'Arquitetura'),
+                slugCategoria: slugCat,
+                imagemUrl: item.imagemUrl || '',
+                descricao: String(item.descricao || 'Descrição técnica do projeto em atualização.'),
+                specs: {
+                    area: (item.specs && item.specs.area) || item.area || 'Sob consulta',
+                    estrutura: (item.specs && item.specs.estrutura) || item.estrutura || 'Sistema misto',
+                    conforto: (item.specs && item.specs.conforto) || item.conforto || 'Conforto ambiental',
+                    status: (item.specs && item.specs.status) || item.status || 'Documentado'
+                },
+                tags: Array.isArray(item.tags) && item.tags.length ? item.tags : ['Executivo', 'Detalhamento']
+            };
+        }
+
+        function updateCounter(visibleCount, totalCount) {
+            if (!counterEl) return;
+            const labelFilter = activeFilter === 'todos' ? 'TODOS' : activeFilter.toUpperCase();
+            counterEl.innerHTML = `<span class="tech-status__dot"></span><span>FILTRO: ${labelFilter} &middot; ${visibleCount}/${totalCount} REGISTROS</span>`;
+        }
+
+        function createSpecItem(label, value) {
+            const box = document.createElement('div');
+            box.className = 'tech-spec-box';
+            const dt = document.createElement('span');
+            dt.className = 'tech-spec-box__label';
+            dt.textContent = label;
+            const dd = document.createElement('strong');
+            dd.className = 'tech-spec-box__value';
+            dd.textContent = String(value);
+            box.append(dt, dd);
+            return box;
+        }
+
+        function renderProjects() {
+            const filtered = activeFilter === 'todos'
+                ? allProjects
+                : allProjects.filter((p) => p.slugCategoria === activeFilter);
+
+            container.replaceChildren();
+            updateCounter(filtered.length, allProjects.length);
+
+            if (filtered.length === 0) {
+                const empty = document.createElement('p');
+                empty.className = 'tech-loading';
+                empty.textContent = 'Nenhum projeto encontrado para esta categoria.';
+                container.appendChild(empty);
+                return;
+            }
+
+            filtered.forEach((project) => {
+                const card = document.createElement('article');
+                card.className = 'pilar-card tech-project-card';
+
+                const mediaWrap = document.createElement('div');
+                mediaWrap.className = 'tech-project-card__media';
+
+                const safeImg = resolveSafeImage(project.imagemUrl);
+                if (safeImg) {
+                    const img = document.createElement('img');
+                    img.src = safeImg;
+                    img.alt = project.titulo;
+                    img.loading = 'lazy';
+                    mediaWrap.appendChild(img);
+                } else {
+                    const placeholder = document.createElement('div');
+                    placeholder.className = 'tech-project-card__placeholder';
+                    placeholder.textContent = `[ ${project.codigo} ]`;
+                    mediaWrap.appendChild(placeholder);
+                }
+
+                const badgeCode = document.createElement('span');
+                badgeCode.className = 'tech-project-card__code';
+                badgeCode.textContent = project.codigo;
+                mediaWrap.appendChild(badgeCode);
+
+                const body = document.createElement('div');
+                body.className = 'tech-project-card__body';
+
+                const metaTop = document.createElement('div');
+                metaTop.className = 'tech-project-card__meta';
+                const catSpan = document.createElement('span');
+                catSpan.className = 'tech-chip';
+                catSpan.textContent = project.categoria;
+                const statusSpan = document.createElement('span');
+                statusSpan.className = 'tech-status-pill';
+                statusSpan.textContent = project.specs.status;
+                metaTop.append(catSpan, statusSpan);
+
+                const title = document.createElement('h3');
+                title.className = 'tech-project-card__title';
+                title.textContent = project.titulo;
+
+                const description = document.createElement('p');
+                description.className = 'tech-project-card__desc';
+                description.textContent = project.descricao;
+
+                const specsGrid = document.createElement('div');
+                specsGrid.className = 'tech-specs-grid';
+                specsGrid.append(
+                    createSpecItem('ÁREA', project.specs.area),
+                    createSpecItem('ESTRUTURA', project.specs.estrutura),
+                    createSpecItem('CONFORTO', project.specs.conforto)
+                );
+
+                const tagsRow = document.createElement('div');
+                tagsRow.className = 'tech-tags-row';
+                project.tags.forEach((tagText) => {
+                    const t = document.createElement('span');
+                    t.className = 'tech-mini-tag';
+                    t.textContent = `#${String(tagText)}`;
+                    tagsRow.appendChild(t);
+                });
+
+                body.append(metaTop, title, description, specsGrid, tagsRow);
+                card.append(mediaWrap, body);
+                container.appendChild(card);
+            });
+        }
+
+        filterButtons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                activeFilter = btn.getAttribute('data-filter') || 'todos';
+                filterButtons.forEach((b) => b.classList.toggle('is-active', b === btn));
+                renderProjects();
+            });
+        });
+
+        (async () => {
+            try {
+                const response = await fetch(`${contextPath}/api/projetos`, { credentials: 'same-origin' });
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                const data = await response.json();
+                allProjects = Array.isArray(data) && data.length > 0
+                    ? data.map(enrichProject)
+                    : fallbackProjects.map(enrichProject);
+            } catch (error) {
+                console.warn('Usando base técnica local para /api/projetos:', error);
+                allProjects = fallbackProjects.map(enrichProject);
+            }
+            renderProjects();
+        })();
+    })();
+
+
+</script>
+</body>

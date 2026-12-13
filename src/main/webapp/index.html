@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<title>Vão & Matéria Arquitetura</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" type="text/css" href="assets/css/main.css">
+	<link rel="stylesheet" href="assets/css/fontawesome.min.css">
+</head>
+<body>
+
+<header>
+	<nav class="mask">
+		<!-- Botão Hambúrguer -->
+		<button type="button" class="menu-hamburguer" id="btn-hamburguer" onclick="toggleMenu(event)" aria-label="Abrir Menu">
+			<i class="fas fa-bars"></i>
+		</button>
+
+		<!-- Lista do Menu -->
+		<ul class="actions special list" id="menu-lista" style="margin-top: 0.2em;">
+			<li><a href="index.html" class="btn-three">Principal</a></li>
+			<li><a href="portifolio.html" class="btn-three">Portfólio</a></li>
+			<li><a href="contato.html" class="btn-three">Contato</a></li>
+			<li><a href="login.html" class="btn-three">Login</a></li>
+		</ul>
+	</nav>
+</header>
+
+<section id="about" class="main">
+
+	<div style="position: relative; width: 100%; height: 60vh; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+		<img src="images/fundoSobreNos.jpg" alt="Banner Nome da Empresa" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1;">
+		<div class="container" style="position: relative; z-index: 3; text-align: center;">
+			<h2 style=" font-size: 3.5rem; font-weight: 300; letter-spacing: 2px; margin: 0; text-shadow: 0 2px 10px rgba(0,0,0,0.5);">Onde a luz encontra o espaço e a matéria ganha sentido.</h2>
+			<p class="conclusion">Arquitetura feita de luz natural, bons encontros e materiais que envelhecem com verdade.</p>
+		</div>
+	</div>
+
+	<div class="content dark style2">
+		<div class="container">
+			<h2 style=" font-size: 2.5rem; font-weight: 100; letter-spacing: 2px; margin: 0; text-shadow: 0 2px 5px rgba(0,0,0,0.5);">Arquitetura residencial, reformas com identidade e espaços comerciais com atenção aos detalhes e à rotina de quem vive neles.</h2>
+			<p>
+				A Vão & Matéria Arquitetura é um escritório especializado em arquitetura residencial, reformas com identidade e espaços comerciais afetivos. O nome reflete dois pilares essenciais do trabalho: o vão — que representa a luz natural, a ventilação, a amplitude e a relação entre interior e exterior — e a matéria — que traduz a verdade dos materiais, as texturas táteis e a durabilidade construtiva.
+			</p>
+		</div>
+	</div>
+
+	<section class="pilares-section">
+		<h2>Precisão em cada etapa do processo.</h2>
+
+		<div class="pilares-grid">
+			<div class="pilar-card">
+				<h3>Missão</h3>
+				<p>
+					Projetar espaços honestos, luminosos e funcionais que respeitem o entorno, valorizem a luz natural e acompanhem a rotina real de quem habita ou trabalha neles.
+				</p>
+			</div>
+
+			<div class="pilar-card">
+				<h3>Visão</h3>
+				<p>
+					Ser reconhecida por uma arquitetura contemporânea acolhedora, com soluções construtivas inteligentes e atenção minuciosa aos detalhes.
+				</p>
+			</div>
+
+			<div class="pilar-card">
+				<h3>Valores</h3>
+				<p>
+					Precisão técnica, clareza na comunicação com o cliente, respeito aos materiais e prazos, e sustentabilidade aplicada ao conforto térmico e luminoso.
+				</p>
+			</div>
+
+			<div class="pilar-card">
+				<h3>Diferenciais</h3>
+				<p>
+					Estudo aprofundado de insolação e fluxos antes do desenho final, compatibilização clara entre arquitetura e marcenaria/iluminação, e acompanhamento próximo das etapas de obra.
+				</p>
+			</div>
+		</div>
+	</section>
+	<section class="secao-impacto" id="numeros">
+		<div class="container-impacto">
+			<div class="grid-impacto">
+
+				<!--Card 1-->
+				<div class="impacto-card">
+					<span class="numero-destaque">250+</span>
+					<p>Projetos finalizados</p>
+				</div>
+
+				<!--CARD 2-->
+				<div class="impacto-card">
+					<span class="numero-destaque">32+</span>
+					<p>Parceria com terceiros</p>
+				</div>
+				<!--CARD 3-->
+				<div class="impacto-card">
+					<span class="numero-destaque">$ 192k+</span>
+					<p>Economia para cliente</p>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section id="portfolio" class="pilares-section">
+		<h2>Projetos</h2>
+		<div id="lista-projetos" class="pilares-grid" aria-live="polite"><p>Carregando projetos…</p></div>
+	</section>
+	<div class="content dark style2">
+		<div class="container">
+			<header style="padding-bottom: 2em; text-align: center;">
+				<h3>Equipe</h3>
+			</header>
+			<div class="row">
+				<div class="col-6 col-12-mobile">
+					<section class="member-card-wrapper" style="text-align: center; background: rgba(255,255,255,0.05); padding: 2em; border-radius: 6px; box-shadow: 0 4px 7px rgba(0,0,0,0.15);">
+						<span class="image fit" style="display: inline-block; max-width: 150px; margin-bottom: 1em;">
+							<img src="images/pic01.jpg" alt="Foto do Sócio 1" style="border-radius: 50%; object-fit: cover; aspect-ratio: 1/1; border: 3px solid rgba(255,255,255,0.2);" />
+                        </span>
+						<h4 style="color: #fff; font-size: 1.3em; margin-bottom: 0.25em;">Helena Andrade</h4>
+						<p style="color: rgba(255,255,255,0.6); font-style: italic; font-size: 0.9em; margin-bottom: 1em; text-align: center">Sócia-Fundadora e Arquiteta Líder</p>
+						</section>
+				</div>
+				<div class="col-6 col-12-mobile">
+				<section class="member-card-wrapper" style="text-align: center; background: rgba(255,255,255,0.05); padding: 2em; border-radius: 6px; box-shadow: 0 4px 7px rgba(0,0,0,0.15);">
+					<span class="image fit" style="display: inline-block; max-width: 150px; margin-bottom: 1em;">
+						<img src="images/pic02.jpg" alt="Foto do Sócio 2" style="border-radius: 50%; object-fit: cover; aspect-ratio: 1/1; border: 3px solid rgba(255,255,255,0.2);" />
+					</span>
+					<h4 style="color: #fff; font-size: 1.3em; margin-bottom: 0.25em;">Carlos Silva</h4>
+					<p style="color: rgba(255,255,255,0.6); font-style: italic; font-size: 0.9em; margin-bottom: 1em; text-align: center">Arquiteto de Projetos e Detalhamento</p>
+					</section>
+				</div>
+				<div class="col-6 col-12-mobile">
+					<section class="member-card-wrapper" style="text-align: center; background: rgba(255,255,255,0.05); padding: 2em; border-radius: 6px; box-shadow: 0 4px 7px rgba(0,0,0,0.15);">
+					<span class="image fit" style="display: inline-block; max-width: 150px; margin-bottom: 1em;">
+						<img src="images/pic03.jpg" alt="Foto do Sócio 3" style="border-radius: 50%; object-fit: cover; aspect-ratio: 1/1; border: 3px solid rgba(255,255,255,0.2);" />
+					</span>
+						<h4 style="color: #fff; font-size: 1.3em; margin-bottom: 0.25em;">Thiago Ferreira</h4>
+						<p style="color: rgba(255,255,255,0.6); font-style: italic; font-size: 0.9em; margin-bottom: 1em; text-align: center">Gestão de Obra e Acompanhamento</p>
+						</section>
+				</div>
+				<div class="col-6 col-12-mobile">
+					<section class="member-card-wrapper" style="text-align: center; background: rgba(255,255,255,0.05); padding: 2em; border-radius: 6px; box-shadow: 0 4px 7px rgba(0,0,0,0.15);">
+					<span class="image fit" style="display: inline-block; max-width: 150px; margin-bottom: 1em;">
+						<img src="images/pic04.jpg" alt="Foto do Sócio 4" style="border-radius: 50%; object-fit: cover; aspect-ratio: 1/1; border: 3px solid rgba(255,255,255,0.2);" />
+					</span>
+						<h4 style="color: #fff; font-size: 1.3em; margin-bottom: 0.25em;">Beatriz Almeida</h4>
+						<p style="color: rgba(255,255,255,0.6); font-style: italic; font-size: 0.9em; margin-bottom: 1em; text-align: center">Coordenadora de Interiores e Iluminação</p>
+						</section>
+				</div>
+			</div>
+		</div>
+			<section class="secao-cta-destaque">
+				<div class="cta-card">
+					<div class="cta-badge">
+						<i class="fas fa-chart-line"></i> Eficiência Operacional
+					</div>
+					<h2>Quer crescer <span>sem caos</span> na produção?</h2>
+					<p>
+						Tenha uma equipe técnica especializada ao seu lado, com prazos claros e foco total na eficiência operacional.
+					</p>
+					<a href="contato.html" class="btn-cta-principal">
+						<i class="far fa-envelope"></i> Enviar projeto para análise <i class="fas fa-arrow-right arrow-icon"></i>
+					</a>
+				</div>
+			</section>
+		</div>
+	</div>
+
+
+</section>
+
+<footer id="contato">
+	<ul class="sociais" style="list-style: none; padding: 0; display: inline-flex; gap: 15px; margin: 0;">
+		<!-- Instagram -->
+		<li>
+			<a href="https://www.instagram.com/" target="_blank" title="Instagram">
+				<i class="fab fa-instagram" style="font-size: 2rem; color: #fff;"></i>
+			</a>
+		</li>
+
+		<!-- WhatsApp (Abre pop-up) -->
+		<li>
+			<a href="javascript:void(0)" onclick="abrirModalWhatsapp()" title="WhatsApp">
+				<i class="fab fa-whatsapp" style="font-size: 2rem; color: #fff;"></i>
+			</a>
+		</li>
+
+		<!-- E-mail -->
+		<li>
+			<a href="mailto:contato@vaomateriaarq.com.br" title="Enviar E-mail">
+				<i class="fas fa-envelope" style="font-size: 2rem; color: #fff;"></i>
+			</a>
+		</li>
+	</ul>
+</footer>
+<script>
+	function toggleMenu(event) {
+		if (event) {
+			event.preventDefault();
+			event.stopPropagation();
+		}
+
+		var menu = document.getElementById('menu-lista');
+		if (!menu) return;
+
+
+		var estiloAtual = window.getComputedStyle(menu).display;
+
+		if (estiloAtual === 'none') {
+			menu.style.setProperty('display', 'flex', 'important');
+		} else {
+			menu.style.setProperty('display', 'none', 'important');
+		}
+	}
+
+	window.addEventListener('resize', function() {
+		var menu = document.getElementById('menu-lista');
+		if (menu && window.innerWidth > 768) {
+			menu.style.removeProperty('display');
+		}
+	});
+</script>
+<script>
+	window.addEventListener('scroll', function() {
+		const nav = document.querySelector('nav');
+		if (window.scrollY > 50) {
+			nav.classList.add('rolado');
+		} else {
+			nav.classList.remove('rolado');
+		}
+	});
+</script>
+
+<script>
+(async () => {
+    const container = document.getElementById('lista-projetos');
+    if (!container) return;
+    const contextPath = window.location.pathname.replace(/\/[^/]*$/, '');
+    try {
+        const response = await fetch(`${contextPath}/api/projetos`, { credentials: 'same-origin' });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const projects = await response.json();
+        container.replaceChildren();
+        if (!Array.isArray(projects) || projects.length === 0) { container.textContent = 'Projetos serão apresentados aqui quando cadastrados.'; return; }
+        projects.forEach((project) => {
+            const card = document.createElement('article'); card.className = 'pilar-card';
+            if (typeof project.imagemUrl === 'string' && /^uploads\/[A-Za-z0-9-]+\.(?:png|jpe?g|gif)$/i.test(project.imagemUrl)) {
+                const image = document.createElement('img'); image.src = new URL(`${contextPath}/${project.imagemUrl}`, window.location.origin).toString(); image.alt = String(project.titulo || 'Projeto'); image.loading = 'lazy'; image.style.cssText = 'width:100%;height:200px;object-fit:cover;border-radius:8px'; card.appendChild(image);
+            }
+            const title = document.createElement('h3'); title.textContent = String(project.titulo || 'Projeto');
+            const category = document.createElement('p'); category.textContent = String(project.categoria || '');
+            const description = document.createElement('p'); description.textContent = String(project.descricao || '');
+            card.append(title, category, description); container.appendChild(card);
+        });
+    } catch (error) { console.error('Falha ao carregar projetos:', error); container.textContent = 'Projetos indisponíveis no momento.'; }
+})();
+</script>
+</body>
+</html>

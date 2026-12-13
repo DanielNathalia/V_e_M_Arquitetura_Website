@@ -1,0 +1,942 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="unnamed" />
+    </artifacts-to-build>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d4aefe5e-06d2-4753-9ed9-70d5acf037f0" name="Changes" comment="feat(login): fixes to admin pages and login on Vercel”">
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/portifolio.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/portifolio.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/catalina.policy" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/catalina.policy" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/catalina.properties" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/catalina.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/context.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/context.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/jaspic-providers.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/jaspic-providers.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/jaspic-providers.xsd" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/jaspic-providers.xsd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/logging.properties" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/logging.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/server.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/server.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/tomcat-users.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/tomcat-users.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/tomcat-users.xsd" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/tomcat-users.xsd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/web.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Procfile" beforeDir="false" afterPath="$PROJECT_DIR$/Procfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/ContatoServlet.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/com/tracodois/conexao/Conexao.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/com/tracodois/conexao/Conexao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/com/tracodois/dao/FeedbackDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/com/tracodois/dao/FeedbackDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/com/tracodois/model/Feedback.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/com/tracodois/model/Feedback.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/com/tracodois/service/EmailService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/com/tracodois/service/EmailService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/dao/MensagemDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/dao/MensagemDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/dao/ProjetoDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/dao/ProjetoDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/dao/UsuarioDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/dao/UsuarioDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/filter/AutenticacaoFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/filter/AutenticacaoFilter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/servlet/DashboardDataServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/servlet/DashboardDataServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/servlet/FeedbackServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/servlet/FeedbackServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/servlet/LoginServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/servlet/LoginServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/servlet/ProjetoServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/servlet/ProjetoServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/Java/servlet/UsuarioServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/servlet/UsuarioServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/Admin.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/Admin.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/admin/cadastrar-projeto.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/admin/cadastrar-projeto.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/admin/dashboard.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/admin/dashboard.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/admin/gerenciar-portfolio.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/admin/gerenciar-portfolio.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/admin.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/admin.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-all.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-all.min.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/LICENSE.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/LICENSE.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/attribution.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/attribution.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/all.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/all.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/all.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/all.min.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/brands.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/brands.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/brands.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/brands.min.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/fontawesome.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/fontawesome.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/regular.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/regular.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/regular.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/regular.min.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/solid.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/solid.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/solid.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/solid.min.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/svg-with-js.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/svg-with-js.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/svg-with-js.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/svg-with-js.min.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/v4-shims.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/v4-shims.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/v4-shims.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/v4-shims.min.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/all.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/all.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/all.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/all.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/brands.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/brands.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/brands.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/brands.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/conflict-detection.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/conflict-detection.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/conflict-detection.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/conflict-detection.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/fontawesome.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/fontawesome.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/fontawesome.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/fontawesome.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/regular.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/regular.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/regular.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/regular.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/solid.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/solid.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/solid.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/solid.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/v4-shims.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/v4-shims.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/v4-shims.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/v4-shims.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_animated.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_animated.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_bordered-pulled.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_bordered-pulled.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_core.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_core.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_fixed-width.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_fixed-width.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_icons.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_icons.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_larger.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_larger.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_list.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_list.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_mixins.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_mixins.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_rotated-flipped.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_rotated-flipped.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_screen-reader.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_screen-reader.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_shims.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_shims.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_stacked.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_stacked.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_variables.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_variables.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/brands.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/brands.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/fontawesome.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/fontawesome.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/regular.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/regular.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/solid.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/solid.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/v4-shims.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/v4-shims.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/categories.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/categories.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/icons.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/icons.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/icons.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/icons.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/shims.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/shims.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/shims.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/shims.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/sponsors.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/sponsors.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_animated.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_animated.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_bordered-pulled.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_bordered-pulled.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_core.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_core.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_fixed-width.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_fixed-width.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_icons.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_icons.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_larger.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_larger.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_list.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_list.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_mixins.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_mixins.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_rotated-flipped.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_rotated-flipped.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_screen-reader.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_screen-reader.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_shims.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_shims.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_stacked.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_stacked.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_variables.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_variables.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/brands.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/brands.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/fontawesome.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/fontawesome.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/regular.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/regular.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/solid.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/solid.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/v4-shims.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/v4-shims.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/sprites/brands.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/sprites/brands.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/sprites/regular.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/sprites/regular.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/sprites/solid.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/sprites/solid.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/webfonts/fa-brands-400.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/webfonts/fa-brands-400.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/webfonts/fa-regular-400.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/webfonts/fa-regular-400.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/webfonts/fa-solid-900.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/webfonts/fa-solid-900.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome.min.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/main.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/admin-usuarios.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/admin-usuarios.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/breakpoints.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/breakpoints.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/browser.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/browser.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/contato.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/contato.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/jquery.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/jquery.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/jquery.scrolly.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/jquery.scrolly.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/login.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/login.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/main.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/util.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/util.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_breakpoints.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_breakpoints.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_functions.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_functions.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_html-grid.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_html-grid.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_mixins.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_mixins.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_vars.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_vars.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_vendor.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_vendor.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/main.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/main.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/webfonts/fa-brands-400.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/webfonts/fa-brands-400.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/webfonts/fa-regular-400.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/webfonts/fa-regular-400.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/webfonts/fa-solid-900.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/webfonts/fa-solid-900.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/contato.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/contato.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/usuarios.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/usuarios.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="d86829e1-f8aa-4f63-ad37-46bda57e1dfa" value="" />
+    </colors>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="1822" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="CSS File" />
+        <option value="JavaScript File" />
+        <option value="HTML File" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;DanielNathalia&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/DanielNathalia/traco_dois.git&quot;,
+    &quot;accountId&quot;: &quot;91887f9c-8ca1-46a7-abe0-a3087050b19f&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/build.gradle" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="LogFilters">
+    <option name="FILTER_ERRORS" value="false" />
+    <option name="FILTER_WARNINGS" value="false" />
+    <option name="FILTER_INFO" value="true" />
+    <option name="FILTER_DEBUG" value="true" />
+    <option name="CUSTOM_FILTER" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000002004554" />
+      <entry key="S2" value="1.003763368302585" />
+      <entry key="S5" value="1.1107561890505815" />
+      <entry key="S10" value="1.4009023418102937" />
+      <entry key="S30" value="2.3963250044730926" />
+      <entry key="S60" value="3.3259056424922075" />
+      <entry key="M2" value="4.273114703072466" />
+      <entry key="M5" value="5.450447403938091" />
+      <entry key="M10" value="8.639209097077995" />
+      <entry key="M15" value="14.320227750633638" />
+      <entry key="M30" value="35.940914485730346" />
+      <entry key="H1" value="84.65633905170665" />
+      <entry key="H2" value="240.61420048034174" />
+      <entry key="H4" value="604.413313263809" />
+      <entry key="D1" value="2201.619487637947" />
+      <entry key="W1" value="3370.260719017995" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.7439567038730937E-166" />
+      <entry key="S5" value="6.750506074586978E-67" />
+      <entry key="S10" value="8.24105969555653E-34" />
+      <entry key="S30" value="1.072235245761017E-11" />
+      <entry key="S60" value="4.225010509969105E-6" />
+      <entry key="M2" value="0.0028285717361305847" />
+      <entry key="M5" value="0.14396269376581527" />
+      <entry key="M10" value="0.5362011681339729" />
+      <entry key="M15" value="0.8350115136836184" />
+      <entry key="M30" value="1.4094804092458542" />
+      <entry key="H1" value="4.990214270513505" />
+      <entry key="H2" value="33.76970788299414" />
+      <entry key="H4" value="119.14577428697811" />
+      <entry key="D1" value="531.6060954352783" />
+      <entry key="W1" value="854.5695491696847" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.718998837682398E-6" />
+      <entry key="MS500" value="0.07031615548560695" />
+      <entry key="S2" value="0.5186736914257597" />
+      <entry key="S5" value="0.8754430973804673" />
+      <entry key="S10" value="1.258147312247143" />
+      <entry key="S30" value="2.30629814396437" />
+      <entry key="S60" value="3.262853568746781" />
+      <entry key="M2" value="4.236489805058199" />
+      <entry key="M5" value="5.5734005343945885" />
+      <entry key="M10" value="9.158423106140605" />
+      <entry key="M15" value="15.13819274121573" />
+      <entry key="M30" value="37.33283002327893" />
+      <entry key="H1" value="89.62598687160046" />
+      <entry key="H2" value="274.34722959565704" />
+      <entry key="H4" value="723.5066934842413" />
+      <entry key="D1" value="2733.191632216408" />
+      <entry key="W1" value="4224.8227629504045" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Fs5h11uVdoDCPHcA0uW1Wzh1No" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Conexao.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CriarUsuarioTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.com.tracodois.conexao.Conexao.executor&quot;: &quot;Run&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Java Scratch.CriarUsuarioTest (1).executor&quot;: &quot;Coverage&quot;,
+    &quot;Java Scratch.CriarUsuarioTest.executor&quot;: &quot;Run&quot;,
+    &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.traco_dois [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.traco_dois [install].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Smart Tomcat.Unnamed.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Natha/OneDrive/Área de Trabalho/Backup19-07/IdeaProjects/traco_dois&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Artifacts&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.12413793&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="" />
+      <recent name="com" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Natha\IdeaProjects\traco_dois\src\main\webapp" />
+      <recent name="C:\Users\Natha\IdeaProjects\traco_dois\src\main\webapp\Dashboard" />
+      <recent name="C:\Users\Natha\IdeaProjects\traco_dois\src\main\webapp\pages" />
+      <recent name="C:\Users\Natha\IdeaProjects\traco_dois\src\main\webapp\WEB-INF\Paginas" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn clean" />
+      <command value="mvn install" />
+    </option>
+  </component>
+  <component name="RunManager" selected="Smart Tomcat.Unnamed">
+    <configuration name="Conexao" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <envs>
+        <env name="DB_PASSWORD" value="N@1401" />
+        <env name="DB_URL" value="jdbc:postgresql://localhost:5432/postgres" />
+        <env name="DB_USER" value="postgres" />
+      </envs>
+      <option name="MAIN_CLASS_NAME" value="com.tracodois.conexao.Conexao" />
+      <module name="vaomateria" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.vaomateria.conexao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CriarUsuarioTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <envs>
+        <env name="DB_PASSWORD" value="N@1401" />
+        <env name="DB_URL" value="jdbc:postgresql://localhost:5432/postgres" />
+        <env name="DB_USER" value="postgres" />
+      </envs>
+      <option name="MAIN_CLASS_NAME" value="dao.CriarUsuarioTest" />
+      <module name="vaomateria" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="com.tracodois.conexao.Conexao (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <envs>
+        <env name="DB_PASSWORD" value="N@1401" />
+        <env name="DB_URL" value="jdbc:postgresql://localhost:5432/postgres" />
+        <env name="DB_USER" value="postgres" />
+      </envs>
+      <option name="MAIN_CLASS_NAME" value="com.tracodois.conexao.Conexao" />
+      <module name="vaomateria" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CriarUsuarioTest (1)" type="Java Scratch" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="test.CriarUsuarioTest" />
+      <option name="SCRATCH_FILE_URL" value="file://$APPLICATION_CONFIG_DIR$/scratches/CriarUsuarioTest.java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CriarUsuarioTest" type="Java Scratch" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="test.CriarUsuarioTest" />
+      <option name="SCRATCH_FILE_URL" value="file://$APPLICATION_CONFIG_DIR$/scratches/scratch.java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="vaomateria" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="vaomateria" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Unnamed" type="com.poratu.idea.plugins.tomcat" nameIsGenerated="true">
+      <predefined_log_file enabled="true" id="Tomcat Localhost Log" />
+      <predefined_log_file enabled="true" id="Tomcat Access Log" />
+      <predefined_log_file id="Tomcat Catalina Log" />
+      <predefined_log_file id="Tomcat Manager Log" />
+      <predefined_log_file id="Tomcat Host Manager Log" />
+      <option name="catalinaBase" value="C:\Users\Natha\.SmartTomcat\traco_dois\traco_dois" />
+      <option name="contextPath" value="/traco_dois" />
+      <option name="docBase" value="$PROJECT_DIR$/src/main/webapp" />
+      <option name="envOptions">
+        <map>
+          <entry key="DB_PASSWORD" value="N@1401" />
+          <entry key="DB_URL" value="jdbc:postgresql://localhost:5432/postgres" />
+          <entry key="DB_USER" value="postgres" />
+        </map>
+      </option>
+      <option name="extraClassPath" value="" />
+      <option name="tomcatInfo">
+        <TomcatInfo>
+          <option name="name" value="Apache Tomcat/9.0.121 (2)" />
+          <option name="path" value="$PROJECT_DIR$/../../../../../../../Program Files/apache-tomcat-9.0.121" />
+          <option name="version" value="9.0.121.0" />
+        </TomcatInfo>
+      </option>
+      <option name="vmOptions" value="" />
+      <module name="vaomateria" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.CriarUsuarioTest" />
+      <item itemvalue="Application.com.tracodois.conexao.Conexao (1)" />
+      <item itemvalue="Application.com.tracodois.conexao.Conexao" />
+      <item itemvalue="Java Scratch.CriarUsuarioTest (1)" />
+      <item itemvalue="Java Scratch.CriarUsuarioTest" />
+      <item itemvalue="Smart Tomcat.Unnamed" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.CriarUsuarioTest" />
+        <item itemvalue="Application.com.tracodois.conexao.Conexao" />
+        <item itemvalue="Java Scratch.CriarUsuarioTest (1)" />
+        <item itemvalue="Java Scratch.CriarUsuarioTest" />
+        <item itemvalue="Application.com.tracodois.conexao.Conexao (1)" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-63390994e64e-intellij.indexing.shared.core-IU-262.8665.337" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.8665.337" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d4aefe5e-06d2-4753-9ed9-70d5acf037f0" name="Changes" comment="" />
+      <created>1782851056510</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782851056510</updated>
+    </task>
+    <task id="LOCAL-00001" summary="chore: initial commit for the Traço dois website">
+      <option name="closed" value="true" />
+      <created>1783291776629</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1783291776629</updated>
+    </task>
+    <task id="LOCAL-00002" summary="chore: initial commit for the Traço dois website">
+      <option name="closed" value="true" />
+      <created>1783292052014</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1783292052014</updated>
+    </task>
+    <task id="LOCAL-00003" summary="refactor: clean up and organize style and index files.">
+      <option name="closed" value="true" />
+      <created>1783310546271</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1783310546272</updated>
+    </task>
+    <task id="LOCAL-00004" summary="refactor: clean up and organize style and index files.">
+      <option name="closed" value="true" />
+      <created>1783310888323</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1783310888323</updated>
+    </task>
+    <task id="LOCAL-00005" summary="feat: structure and adjustments to the About Us section&#10;- Added institutional texts and company description&#10;- Stabilized the page layout">
+      <option name="closed" value="true" />
+      <created>1783385064890</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1783385064890</updated>
+    </task>
+    <task id="LOCAL-00006" summary="feat: Styling adjustments to the contact and home pages">
+      <option name="closed" value="true" />
+      <created>1783697303032</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1783697303033</updated>
+    </task>
+    <task id="LOCAL-00007" summary="feat: Styling adjustments to the contact and home pages">
+      <option name="closed" value="true" />
+      <created>1783698762978</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1783698762978</updated>
+    </task>
+    <task id="LOCAL-00008" summary="feat: Background Image Settings">
+      <option name="closed" value="true" />
+      <created>1783699431624</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1783699431624</updated>
+    </task>
+    <task id="LOCAL-00009" summary="feat: Background Image Settings">
+      <option name="closed" value="true" />
+      <created>1783701172577</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1783701172577</updated>
+    </task>
+    <task id="LOCAL-00010" summary="feat: Background Image Settings">
+      <option name="closed" value="true" />
+      <created>1783710729569</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1783710729569</updated>
+    </task>
+    <task id="LOCAL-00011" summary="feat: Background Image Settings">
+      <option name="closed" value="true" />
+      <created>1783711009356</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1783711009356</updated>
+    </task>
+    <task id="LOCAL-00012" summary="feat: Background Image Settings">
+      <option name="closed" value="true" />
+      <created>1783711238041</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1783711238041</updated>
+    </task>
+    <task id="LOCAL-00013" summary="feat: Background Image Settings">
+      <option name="closed" value="true" />
+      <created>1783712293366</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1783712293366</updated>
+    </task>
+    <task id="LOCAL-00014" summary="feat: Background Image Settings">
+      <option name="closed" value="true" />
+      <created>1783712460291</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1783712460291</updated>
+    </task>
+    <task id="LOCAL-00015" summary="feat: Background Image Settings">
+      <option name="closed" value="true" />
+      <created>1783719139211</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1783719139211</updated>
+    </task>
+    <task id="LOCAL-00016" summary="feat: Background Image Settings">
+      <option name="closed" value="true" />
+      <created>1783719550222</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1783719550223</updated>
+    </task>
+    <task id="LOCAL-00017" summary="feat: Background Image Settings">
+      <option name="closed" value="true" />
+      <created>1783719722715</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1783719722715</updated>
+    </task>
+    <task id="LOCAL-00018" summary="feat: Background Image Settings">
+      <option name="closed" value="true" />
+      <created>1783719925139</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1783719925139</updated>
+    </task>
+    <task id="LOCAL-00019" summary="feat: Page Styling Corrections">
+      <option name="closed" value="true" />
+      <created>1783733065157</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1783733065157</updated>
+    </task>
+    <task id="LOCAL-00020" summary="feat: Page Styling Corrections">
+      <option name="closed" value="true" />
+      <created>1783733371146</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1783733371147</updated>
+    </task>
+    <task id="LOCAL-00021" summary="feat: Page Styling Corrections">
+      <option name="closed" value="true" />
+      <created>1783733515101</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1783733515101</updated>
+    </task>
+    <task id="LOCAL-00022" summary="feat: Page Styling Corrections">
+      <option name="closed" value="true" />
+      <created>1783733909963</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1783733909963</updated>
+    </task>
+    <task id="LOCAL-00023" summary="feat: Page Styling Corrections">
+      <option name="closed" value="true" />
+      <created>1783734016612</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1783734016612</updated>
+    </task>
+    <task id="LOCAL-00024" summary="feat: Page Styling Corrections">
+      <option name="closed" value="true" />
+      <created>1783735057049</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1783735057050</updated>
+    </task>
+    <task id="LOCAL-00025" summary="feat: Styling corrections to the Contact page">
+      <option name="closed" value="true" />
+      <created>1783735157922</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1783735157923</updated>
+    </task>
+    <task id="LOCAL-00026" summary="feat: Styling corrections to the Contact page">
+      <option name="closed" value="true" />
+      <created>1783735846690</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1783735846690</updated>
+    </task>
+    <task id="LOCAL-00027" summary="feat: Styling corrections to the Contact page">
+      <option name="closed" value="true" />
+      <created>1783735992998</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1783735992998</updated>
+    </task>
+    <task id="LOCAL-00028" summary="feat: Styling corrections to the Contact page">
+      <option name="closed" value="true" />
+      <created>1783736197578</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1783736197578</updated>
+    </task>
+    <task id="LOCAL-00029" summary="feat: Styling corrections to the Contact page">
+      <option name="closed" value="true" />
+      <created>1783739073357</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1783739073357</updated>
+    </task>
+    <task id="LOCAL-00030" summary="feat: add page login adm">
+      <option name="closed" value="true" />
+      <created>1783739504618</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1783739504619</updated>
+    </task>
+    <task id="LOCAL-00031" summary="feat: add page login adm">
+      <option name="closed" value="true" />
+      <created>1783740400397</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1783740400398</updated>
+    </task>
+    <task id="LOCAL-00032" summary="feat: add page login adm">
+      <option name="closed" value="true" />
+      <created>1783741070046</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1783741070046</updated>
+    </task>
+    <task id="LOCAL-00033" summary="feat: add page Gerenciar usuarios">
+      <option name="closed" value="true" />
+      <created>1783781991432</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1783781991433</updated>
+    </task>
+    <task id="LOCAL-00034" summary="feat: Implements environment variables for DB connection and refines admin styling&#10;&#10;- Updates Conexao.java to use DB_URL, DB_USER, and DB_PASSWORD from environment variables.&#10;- Adds the getConexao() method for compatibility.&#10;- Corrects the scope of the PostgreSQL dependency in pom.xml">
+      <option name="closed" value="true" />
+      <created>1783903835590</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1783903835591</updated>
+    </task>
+    <task id="LOCAL-00035" summary="feat: Implements page styling and adds new pages, such as the user management page.">
+      <option name="closed" value="true" />
+      <created>1783903965650</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1783903965651</updated>
+    </task>
+    <task id="LOCAL-00036" summary="feat: Implementation of logic and styling of feedback messages.">
+      <option name="closed" value="true" />
+      <created>1783921030850</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1783921030851</updated>
+    </task>
+    <task id="LOCAL-00037" summary="feat: Styling corrections to the menu and home page">
+      <option name="closed" value="true" />
+      <created>1783924994511</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1783924994511</updated>
+    </task>
+    <task id="LOCAL-00038" summary="feat: Styling corrections to the menu and home page">
+      <option name="closed" value="true" />
+      <created>1783995265947</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1783995265948</updated>
+    </task>
+    <task id="LOCAL-00039" summary="feat: Styling corrections to the menu">
+      <option name="closed" value="true" />
+      <created>1783995467111</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1783995467111</updated>
+    </task>
+    <task id="LOCAL-00040" summary="feat: Styling corrections to the menu">
+      <option name="closed" value="true" />
+      <created>1783995911256</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1783995911256</updated>
+    </task>
+    <task id="LOCAL-00041" summary="feat: Corrections page home">
+      <option name="closed" value="true" />
+      <created>1783996206468</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1783996206471</updated>
+    </task>
+    <task id="LOCAL-00042" summary="feat: Implements a back-end system for processing and approving feedback">
+      <option name="closed" value="true" />
+      <created>1784088912034</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1784088912035</updated>
+    </task>
+    <task id="LOCAL-00043" summary="feat: Implements Dockerfile changes">
+      <option name="closed" value="true" />
+      <created>1784090741137</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1784090741137</updated>
+    </task>
+    <task id="LOCAL-00044" summary="feat: Implements Dockerfile changes">
+      <option name="closed" value="true" />
+      <created>1784092026053</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1784092026053</updated>
+    </task>
+    <task id="LOCAL-00045" summary="feat: Corrections by pom.xml">
+      <option name="closed" value="true" />
+      <created>1784224849105</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1784224849105</updated>
+    </task>
+    <task id="LOCAL-00046" summary="feat: Corrections by pom.xml">
+      <option name="closed" value="true" />
+      <created>1784228541459</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1784228541459</updated>
+    </task>
+    <task id="LOCAL-00047" summary="feat: Corrections by pom.xml">
+      <option name="closed" value="true" />
+      <created>1784229764985</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1784229764985</updated>
+    </task>
+    <task id="LOCAL-00048" summary="feat: Corrections by Dockerfile">
+      <option name="closed" value="true" />
+      <created>1784230670281</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1784230670281</updated>
+    </task>
+    <option name="localTasksCounter" value="49" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="chore: initial commit for the Traço dois website" />
+    <MESSAGE value="refactor: clean up and organize style and index files." />
+    <MESSAGE value="feat: structure and adjustments to the About Us section&#10;- Added institutional texts and company description&#10;- Stabilized the page layout" />
+    <MESSAGE value="feat: Styling adjustments to the contact and home pages" />
+    <MESSAGE value="feat: Background Image Settings" />
+    <MESSAGE value="feat: Page Styling Corrections" />
+    <MESSAGE value="feat: Styling corrections to the Contact page" />
+    <MESSAGE value="feat: add page login adm" />
+    <MESSAGE value="feat: add page Gerenciar usuarios" />
+    <MESSAGE value="feat: Implements environment variables for DB connection and refines admin styling&#10;&#10;- Updates Conexao.java to use DB_URL, DB_USER, and DB_PASSWORD from environment variables.&#10;- Adds the getConexao() method for compatibility.&#10;- Corrects the scope of the PostgreSQL dependency in pom.xml" />
+    <MESSAGE value="feat: Implements page styling and adds new pages, such as the user management page." />
+    <MESSAGE value="feat: Implementation of logic and styling of feedback messages." />
+    <MESSAGE value="feat: Styling corrections to the menu and home page" />
+    <MESSAGE value="feat: Styling corrections to the menu" />
+    <MESSAGE value="feat: Corrections page home" />
+    <MESSAGE value="feat: Implements a back-end system for processing and approving feedback" />
+    <MESSAGE value="feat: Implements Dockerfile changes" />
+    <MESSAGE value="feat: Corrections by pom.xml" />
+    <MESSAGE value="feat: Corrections by Dockerfile" />
+    <MESSAGE value="feat: refactored mobile navigation, fixed alignment issues, and added a new CTA in Glassmorphism" />
+    <MESSAGE value="feat: correction page home" />
+    <MESSAGE value="feat(login): fixes to admin pages and login”" />
+    <MESSAGE value="feat(login): fixes to admin pages and login on Vercel”" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat(login): fixes to admin pages and login on Vercel”" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.sql.SQLException" package="java.sql" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/traco_dois$Conexao.ic" NAME="Conexao Coverage Results" MODIFIED="1782924281669" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+  </component>
+</project>

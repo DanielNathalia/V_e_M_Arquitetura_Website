@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact name="unnamed">
+    <output-path>$PROJECT_DIR$/out/artifacts/unnamed</output-path>
+    <root id="root">
+      <element id="library" level="project" name="Maven: org.postgresql:postgresql:42.7.11" />
+      <element id="file-copy" path="$PROJECT_DIR$/../../../../Program Files/PostgreSQL/postgresql-42.6.0.jar" />
+    </root>
+  </artifact>
+</component>

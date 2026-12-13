@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <title>Painel — Nome da Empresa</title>
+    <style>
+        :root { color-scheme: dark; --bg:#111827; --panel:#1f2937; --muted:#9ca3af; --line:#374151; --accent:#34d399; }
+        * { box-sizing:border-box; }
+        body { margin:0; background:var(--bg); color:#f9fafb; font:16px/1.5 system-ui,sans-serif; }
+        header { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1rem clamp(1rem,4vw,3rem); border-bottom:1px solid var(--line); }
+        header a, nav a { color:#a7f3d0; text-decoration:none; }
+        nav { display:flex; flex-wrap:wrap; gap:1rem; padding:1rem clamp(1rem,4vw,3rem); background:#172033; }
+        main { max-width:1100px; margin:auto; padding:2rem clamp(1rem,4vw,3rem); }
+        .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:1rem; margin:1.5rem 0; }
+        .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:1.3rem; }
+        .value { display:block; font-size:2rem; font-weight:700; color:var(--accent); }
+        .muted { color:var(--muted); }
+        .actions { display:flex; flex-wrap:wrap; gap:.75rem; margin-top:1rem; }
+        .actions a { padding:.7rem 1rem; border-radius:8px; background:#065f46; color:white; text-decoration:none; }
+        #notice { min-height:1.5em; }
+        @media(max-width:600px) { header { align-items:flex-start; flex-direction:column; } }
+    </style>
+</head>
+<body>
+<header>
+    <div><strong>Nome da Empresa</strong><div class="muted">Painel administrativo</div></div>
+    <div>Olá, <span id="user-name">administrador</span></div>
+</header>
+<nav aria-label="Navegação administrativa">
+    <a href="dashboard.html" aria-current="page">Painel</a>
+    <a href="gerenciar-portfolio.jsp">Portfólio</a>
+    <a href="cadastrar-projeto.jsp">Cadastrar projeto</a>
+    <a href="feedbacks.html">Mensagens</a>
+    <a href="../usuarios.html">Administradores</a>
+    <a href="../logout">Encerrar sessão</a>
+</nav>
+<main>
+    <h1>Visão geral</h1>
+    <p class="muted">Indicadores carregados do banco de dados.</p>
+    <p id="notice" role="status" class="muted">Carregando dados…</p>
+    <section class="cards" aria-label="Indicadores">
+        <article class="card"><span class="value" id="pending">—</span><span>Projetos a iniciar</span></article>
+        <article class="card"><span class="value" id="progress">—</span><span>Projetos em andamento</span></article>
+        <article class="card"><span class="value" id="completed">—</span><span>Projetos concluídos no ano</span></article>
+        <article class="card"><span class="value" id="messages">—</span><span>Mensagens pendentes</span></article>
+    </section>
+    <section class="card">
+        <h2>Atalhos</h2>
+        <p class="muted">Gerencie projetos e revise mensagens recebidas.</p>
+        <div class="actions">
+            <a href="cadastrar-projeto.jsp">Cadastrar projeto</a>
+            <a href="gerenciar-portfolio.jsp">Ver portfólio</a>
+            <a href="feedbacks.html">Revisar mensagens</a>
+        </div>
+    </section>
+</main>
+<script>
+(() => {
+    const contextPath = window.location.pathname.replace(/\/admin\/.*$/, '');
+    const loginPath = `${contextPath}/login.html`;
+    fetch(`${contextPath}/dadosDashboard`, { credentials: 'same-origin', headers: { Accept: 'application/json' } })
+        .then(async (response) => {
+            if (response.status === 401) { window.location.replace(loginPath); return null; }
+            if (!response.ok) throw new Error(`Falha ao carregar os dados (${response.status})`);
+            return response.json();
+        })
+        .then((data) => {
+            if (!data) return;
+            document.getElementById('user-name').textContent = String(data.usuario || 'administrador');
+            document.getElementById('pending').textContent = String(data.aIniciar ?? 0);
+            document.getElementById('progress').textContent = String(data.emAndamento ?? 0);
+            document.getElementById('completed').textContent = String(data.concluidosAno ?? 0);
+            document.getElementById('messages').textContent = String(data.mensagens ?? 0);
+            document.getElementById('notice').textContent = 'Dados atualizados.';
+        })
+        .catch((error) => { document.getElementById('notice').textContent = error.message; });
+})();
+</script>
+</body>
+</html>

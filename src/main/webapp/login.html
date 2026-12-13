@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <title>Login Administrativo - Nome da Empresa</title>
+    <style>
+        .login-container {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 2.5em 2em;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Padronização dos Campos de Input */
+        .input-group {
+            position: relative;
+            margin-bottom: 1.25rem;
+            width: 100%;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 6px;
+            color: #ffffff;
+            font-size: 0.95rem;
+            outline: none;
+            transition: all 0.2s ease;
+            box-sizing: border-box;
+        }
+
+        .form-input::placeholder {
+            color: #9ca3af;
+        }
+
+        .form-input:focus {
+            border-color: #25d366;
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .form-input-password {
+            padding-right: 2.8rem;
+        }
+
+        /* Ícone de Olho */
+        .toggle-password {
+            position: absolute;
+            right: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            color: #9ca3af;
+            font-size: 1.1rem;
+            transition: color 0.2s ease;
+            z-index: 10;
+            border: 0;
+            padding: 0;
+            background: transparent;
+        }
+
+        .toggle-password:hover {
+            color: #ffffff;
+        }
+
+        #msg-error {
+            display: none;
+            background: rgba(239, 68, 68, 0.2);
+            border: 1px solid #ef4444;
+            color: #fca5a5;
+            padding: 0.8em;
+            border-radius: 8px;
+            margin-bottom: 1.2em;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+<section id="about" class="main">
+    <header>
+        <div class="container">
+            <h2>Painel Administrativo</h2>
+        </div>
+    </header>
+
+    <div class="content dark style2">
+        <div class="container">
+            <div class="login-container">
+                <h3>Acesso Restrito</h3>
+                <div id="msg-error">Usuário ou senha incorretos!</div>
+
+                <!-- A rota é relativa à origem e preserva o contexto da aplicação. -->
+                <form action="login" method="POST">
+
+                    <!-- CAMPO USUÁRIO -->
+                    <div class="input-group">
+                        <input type="text" id="usuario" name="usuario" class="form-input" placeholder="Usuário" required autocomplete="username">
+                    </div>
+
+                    <!-- CAMPO SENHA -->
+                    <div class="input-group">
+                        <input type="password" id="senha" name="senha" class="form-input form-input-password" placeholder="Digite sua senha" autocomplete="current-password" required>
+                        <button type="button" class="toggle-password" id="toggleSenha" aria-label="Mostrar senha" aria-pressed="false"><i class="fas fa-eye" aria-hidden="true"></i></button>
+                    </div>
+
+                    <!-- BOTÕES -->
+                    <button type="submit" style="width: 100%; padding: 0.8rem; background: #25d366; border: none; border-radius: 6px; color: #fff; font-weight: bold; cursor: pointer; margin-bottom: 0.8rem;">Entrar</button>
+
+                    <a href="../index.html" style="display: block; text-align: center; width: 100%; padding: 0.8rem; border: 1px solid rgba(255,255,255,0.3); border-radius: 6px; color: #fff; text-decoration: none; box-sizing: border-box;">Voltar ao Site</a>
+
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BIBLIOTECAS E SCRIPTS -->
+
+
+
+<script>
+(() => {
+    const error = new URLSearchParams(window.location.search).get('erro');
+    const message = document.getElementById('msg-error');
+    if (error && message) {
+        message.textContent = error === 'db'
+            ? 'Não foi possível validar o acesso no momento. Tente novamente mais tarde.'
+            : 'Usuário ou senha incorretos ou acesso temporariamente indisponível.';
+        message.style.display = 'block';
+    }
+    const toggle = document.getElementById('toggleSenha');
+    const password = document.getElementById('senha');
+    toggle?.addEventListener('click', () => {
+        const show = password.type === 'password';
+        password.type = show ? 'text' : 'password';
+        toggle.setAttribute('aria-pressed', String(show));
+        toggle.setAttribute('aria-label', show ? 'Ocultar senha' : 'Mostrar senha');
+    });
+})();
+</script>
+</body>
+</html>

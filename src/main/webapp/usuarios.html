@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/admin.css" />
+    <title>Nome da Empresa — Administração de Usuários</title>
+</head>
+<body>
+<section id="about" class="main">
+    <header>
+        <div class="container">
+            <nav class="mask">
+                <a href="admin/dashboard.html">Painel</a>
+                <ul class="list">
+                    <li><a href="admin/gerenciar-portfolio.jsp">Portfólio</a></li>
+                    <li><a href="admin/feedbacks.html">Mensagens</a></li>
+                    <li><a href="logout">Encerrar sessão</a></li>
+                </ul>
+            </nav>
+            <h1>Gerenciamento de Usuários</h1>
+            <p>Adicione ou remova administradores do sistema.</p>
+        </div>
+    </header>
+
+    <div class="content dark style2">
+        <div class="container">
+
+            <!-- Formulário de Novo Usuário -->
+            <div class="admin-box">
+                <h3>Novo Administrador</h3>
+                <div class="add-user-form">
+                    <input type="text" id="novoUsuario" placeholder="Usuário" minlength="3" maxlength="64" autocomplete="off" required>
+                    <input type="password" id="novaSenha" placeholder="Senha (12+ caracteres; máx. 72 bytes UTF-8)" minlength="12" maxlength="72" autocomplete="new-password" required>
+
+                    <button type="button" class="btn-three-admin btn-add-admin" onclick="adicionarUsuario()">
+                        Adicionar Usuário
+                    </button>
+                </div>
+            </div>
+
+            <!-- Lista de Usuários -->
+            <div class="admin-box">
+                <h3>Usuários Cadastrados</h3>
+                <table>
+                    <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Usuário</th>
+                        <th>Ações</th>
+                    </tr>
+                    </thead>
+                    <tbody id="tabelaUsuarios">
+                    <!-- Preenchido via JavaScript -->
+                    <tr>
+                        <td colspan="3">Carregando usuários...</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script src="assets/js/admin-usuarios.js"></script>
+</body>
+</html>
