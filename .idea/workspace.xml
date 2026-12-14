@@ -10,147 +10,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d4aefe5e-06d2-4753-9ed9-70d5acf037f0" name="Changes" comment="feat(login): fixes to admin pages and login on Vercel”">
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/portifolio.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/portifolio.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/catalina.policy" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/catalina.policy" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/catalina.properties" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/catalina.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/context.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/context.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/jaspic-providers.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/jaspic-providers.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/jaspic-providers.xsd" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/jaspic-providers.xsd" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/logging.properties" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/logging.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/server.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/server.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/tomcat-users.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/tomcat-users.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/tomcat-users.xsd" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/tomcat-users.xsd" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/traco_dois/conf/web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.smarttomcat/vao_materia/conf/web.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Procfile" beforeDir="false" afterPath="$PROJECT_DIR$/Procfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/ContatoServlet.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/com/tracodois/conexao/Conexao.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/com/tracodois/conexao/Conexao.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/com/tracodois/dao/FeedbackDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/com/tracodois/dao/FeedbackDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/com/tracodois/model/Feedback.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/com/tracodois/model/Feedback.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/com/tracodois/service/EmailService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/com/tracodois/service/EmailService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/dao/MensagemDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/dao/MensagemDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/dao/ProjetoDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/dao/ProjetoDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/dao/UsuarioDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/dao/UsuarioDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/filter/AutenticacaoFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/filter/AutenticacaoFilter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/servlet/DashboardDataServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/servlet/DashboardDataServlet.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/servlet/FeedbackServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/servlet/FeedbackServlet.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/servlet/LoginServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/servlet/LoginServlet.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/servlet/ProjetoServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/servlet/ProjetoServlet.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/Java/servlet/UsuarioServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/Java/servlet/UsuarioServlet.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/Admin.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/Admin.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/admin/cadastrar-projeto.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/admin/cadastrar-projeto.jsp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/admin/dashboard.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/admin/dashboard.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/admin/gerenciar-portfolio.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/admin/gerenciar-portfolio.jsp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/admin.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/admin.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-all.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-all.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/LICENSE.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/LICENSE.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/attribution.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/attribution.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/all.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/all.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/all.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/all.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/brands.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/brands.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/brands.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/brands.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/fontawesome.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/fontawesome.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/regular.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/regular.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/regular.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/regular.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/solid.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/solid.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/solid.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/solid.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/svg-with-js.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/svg-with-js.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/svg-with-js.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/svg-with-js.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/v4-shims.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/v4-shims.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/v4-shims.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/css/v4-shims.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/all.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/all.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/all.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/all.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/brands.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/brands.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/brands.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/brands.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/conflict-detection.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/conflict-detection.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/conflict-detection.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/conflict-detection.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/fontawesome.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/fontawesome.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/fontawesome.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/fontawesome.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/regular.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/regular.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/regular.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/regular.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/solid.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/solid.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/solid.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/solid.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/v4-shims.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/v4-shims.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/v4-shims.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/js/v4-shims.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_animated.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_animated.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_bordered-pulled.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_bordered-pulled.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_core.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_core.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_fixed-width.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_fixed-width.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_icons.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_icons.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_larger.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_larger.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_list.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_list.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_mixins.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_mixins.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_rotated-flipped.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_rotated-flipped.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_screen-reader.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_screen-reader.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_shims.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_shims.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_stacked.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_stacked.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_variables.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/_variables.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/brands.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/brands.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/fontawesome.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/fontawesome.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/regular.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/regular.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/solid.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/solid.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/v4-shims.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/less/v4-shims.less" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/categories.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/categories.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/icons.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/icons.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/icons.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/icons.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/shims.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/shims.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/shims.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/shims.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/sponsors.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/metadata/sponsors.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_animated.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_animated.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_bordered-pulled.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_bordered-pulled.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_core.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_core.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_fixed-width.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_fixed-width.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_icons.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_icons.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_larger.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_larger.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_list.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_list.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_mixins.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_mixins.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_rotated-flipped.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_rotated-flipped.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_screen-reader.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_screen-reader.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_shims.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_shims.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_stacked.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_stacked.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_variables.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/_variables.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/brands.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/brands.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/fontawesome.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/fontawesome.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/regular.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/regular.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/solid.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/solid.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/v4-shims.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/scss/v4-shims.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/sprites/brands.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/sprites/brands.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/sprites/regular.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/sprites/regular.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/sprites/solid.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/sprites/solid.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/webfonts/fa-brands-400.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/webfonts/fa-brands-400.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/webfonts/fa-regular-400.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/webfonts/fa-regular-400.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/webfonts/fa-solid-900.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome-free-5.15.4-web/webfonts/fa-solid-900.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/fontawesome.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/css/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/css/main.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/admin-usuarios.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/admin-usuarios.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/breakpoints.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/breakpoints.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/browser.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/browser.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/contato.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/contato.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/jquery.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/jquery.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/jquery.scrolly.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/jquery.scrolly.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/login.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/login.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/main.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/js/util.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/js/util.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_breakpoints.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_breakpoints.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_functions.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_functions.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_html-grid.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_html-grid.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_mixins.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_mixins.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_vars.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_vars.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_vendor.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/libs/_vendor.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/sass/main.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/sass/main.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/webfonts/fa-brands-400.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/webfonts/fa-brands-400.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/webfonts/fa-regular-400.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/webfonts/fa-regular-400.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/assets/webfonts/fa-solid-900.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/assets/webfonts/fa-solid-900.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/contato.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/contato.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/login.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/usuarios.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/usuarios.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -420,17 +280,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration default="true" type="JetRunConfigurationType">
-      <module name="vaomateria" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
-      <module name="vaomateria" />
-      <option name="filePath" />
-      <method v="2" />
-    </configuration>
     <configuration name="Unnamed" type="com.poratu.idea.plugins.tomcat" nameIsGenerated="true">
       <predefined_log_file enabled="true" id="Tomcat Localhost Log" />
       <predefined_log_file enabled="true" id="Tomcat Access Log" />
@@ -462,9 +311,9 @@
       </method>
     </configuration>
     <list>
+      <item itemvalue="Application.Conexao" />
       <item itemvalue="Application.CriarUsuarioTest" />
       <item itemvalue="Application.com.tracodois.conexao.Conexao (1)" />
-      <item itemvalue="Application.com.tracodois.conexao.Conexao" />
       <item itemvalue="Java Scratch.CriarUsuarioTest (1)" />
       <item itemvalue="Java Scratch.CriarUsuarioTest" />
       <item itemvalue="Smart Tomcat.Unnamed" />
@@ -472,7 +321,6 @@
     <recent_temporary>
       <list>
         <item itemvalue="Application.CriarUsuarioTest" />
-        <item itemvalue="Application.com.tracodois.conexao.Conexao" />
         <item itemvalue="Java Scratch.CriarUsuarioTest (1)" />
         <item itemvalue="Java Scratch.CriarUsuarioTest" />
         <item itemvalue="Application.com.tracodois.conexao.Conexao (1)" />
